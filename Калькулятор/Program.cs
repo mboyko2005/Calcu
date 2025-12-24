@@ -1,2 +1,2 @@
 ﻿сау
-Console.WriteLine("Hello, World!");
+Console.WriteLine("я тебя люлблю");
